@@ -1,0 +1,6 @@
+[
+  {
+    "ip": "192.168.1.13",
+    "hosts": ["mail.nmtechinnovation.local", "op.nmtechinnovation.local", "git.nmtechinnovation.local", "webmail.nmtechinnovation.local", "dolibarr.nmtechinnovarion.local"]
+  }
+]
